@@ -1,0 +1,5 @@
+# app-ads.txt for AdMob and App Store
+# Replace placeholder values with your actual AdMob Publisher ID and App ID
+# Format: google.com, pub-xxxxxxxxxxxxxxxx, APP, ca-app-pub-xxxxxxxxxxxxxxxx~xxxxxxxxxx
+
+google.com, pub-REPLACE_WITH_YOUR_PUB_ID, APP, ca-app-pub-REPLACE_WITH_YOUR_APP_ID
